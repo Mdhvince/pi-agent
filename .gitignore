@@ -33,3 +33,5 @@
 !/tests/setup-config.test.mjs
 !/tests/centered-input-block.test.mjs
 !/tests/fleet-footer.test.mjs
+
+skills/build-mac-app/
