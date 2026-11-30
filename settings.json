@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.1",
+  "lastChangelogVersion": "1.7.0",
   "theme": "fleet-dark",
   "defaultProvider": "ollama-cloud",
   "defaultModel": "gemma4:31b-cloud",
@@ -37,15 +37,12 @@
   "enabledModels": [
     "ollama-cloud/gemma4:31b-cloud",
     "ollama-cloud/deepseek-v4.1-flash",
-    "ollama-cloud/minimax-m3.1-flash",
     "ollama-cloud/kimi-k3.1-pro:cloud",
-    "ollama-cloud/mimo-v2.6-flash",
-    "ollama-cloud/mimo-v2.6-pro",
+    "ollama-cloud/inkling-2-small",
     "ollama-local/flint:latest",
     "ollama-local/qwen3.8:27b-mlx",
     "ollama-local/inkling-2-mini:latest",
-    "openrouter/google/gemini-4-carbon",
-    "openrouter/tencent/hy4"
+    "openrouter/google/gemini-4-carbon"
   ],
   "extensions": [
     "-builtin:mcp"
